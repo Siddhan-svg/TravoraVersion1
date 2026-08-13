@@ -1,0 +1,47 @@
+[
+  {
+    "id": "e1",
+    "date": "2026-05-24",
+    "category": "Lodging",
+    "emoji": "🏨",
+    "description": "Amari Vouliagmeni Hotel",
+    "amount": 842,
+    "currency": "USD"
+  },
+  {
+    "id": "e2",
+    "date": "2026-05-22",
+    "category": "Transportation",
+    "emoji": "✈️",
+    "description": "Aegean Airlines - ATH to JTR",
+    "amount": 215.5,
+    "currency": "USD"
+  },
+  {
+    "id": "e3",
+    "date": "2026-05-20",
+    "category": "Dining",
+    "emoji": "🍽️",
+    "description": "Varoulko Seaside Restaurant",
+    "amount": 120,
+    "currency": "USD"
+  },
+  {
+    "id": "e4",
+    "date": "2026-05-19",
+    "category": "Culture",
+    "emoji": "🏛️",
+    "description": "MoMA Entry & Tour",
+    "amount": 95,
+    "currency": "USD"
+  },
+  {
+    "id": "e5",
+    "date": "2026-05-18",
+    "category": "Shopping",
+    "emoji": "🛍️",
+    "description": "Fifth Avenue Souvenirs",
+    "amount": 245.8,
+    "currency": "USD"
+  }
+]

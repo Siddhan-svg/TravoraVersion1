@@ -1,0 +1,37 @@
+[
+  {
+    "id": "m1",
+    "category": "Flight",
+    "fact": "Prefers window seats"
+  },
+  {
+    "id": "m2",
+    "category": "Dietary",
+    "fact": "Allergic to shellfish"
+  },
+  {
+    "id": "m3",
+    "category": "Lodging",
+    "fact": "Loves boutique hotels"
+  },
+  {
+    "id": "m4",
+    "category": "Activity",
+    "fact": "Avoids crowded museums"
+  },
+  {
+    "id": "m_1780043184899",
+    "category": "Flight",
+    "fact": "Prefers Window Seat"
+  },
+  {
+    "id": "m_1780043184905",
+    "category": "Dietary",
+    "fact": "Allergic to shellfish"
+  },
+  {
+    "id": "m_1780043184946",
+    "category": "Lodging",
+    "fact": "Loves boutique hotels"
+  }
+]

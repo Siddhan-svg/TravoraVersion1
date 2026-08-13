@@ -1,0 +1,6 @@
+{
+  "name": "Travora",
+  "description": "Travora — Full Dashboard Build: AI Travel Agent Dashboard with editorial planning, real-time budgeting, wallet control, and flight/hotel discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
